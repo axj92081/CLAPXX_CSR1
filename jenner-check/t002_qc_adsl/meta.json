@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_qc_adsl",
+  "source_file": "QC/qc_adsl.sas",
+  "source_blob_sha": "d256e6fcd8680f79a038282cf3931d1559437ccf",
+  "source_commit": "8d19ac6829f38d30ab201a5cf0dd801e54787705",
+  "notes": "QC counterpart to production/adsl.sas: copies dataset xyz1 into xyz. xyz1 was never defined in the repo, so autoexec.sas supplies the same 8-row mock ADSL-shaped dataset used in t001. script.sas is byte-identical to the upstream file."
+}
