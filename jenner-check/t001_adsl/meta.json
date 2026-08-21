@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_adsl",
+  "source_file": "production/adsl.sas",
+  "source_blob_sha": "88fe1dd7fb01eb0640d2fb48477e3e2cd35be195",
+  "source_commit": "8d19ac6829f38d30ab201a5cf0dd801e54787705",
+  "notes": "Script copies dataset pqr into abc twice (a duplicated practice block in the original file); pqr was never defined in the repo, so autoexec.sas supplies an 8-row mock ADSL-shaped dataset (subject id, treatment arm, age, sex) matching the CSR/ADSL naming this repo implies. script.sas is otherwise byte-identical to the upstream file."
+}
